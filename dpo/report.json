@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2025-11-23T14:23:57.908Z",
+  "generatedAt": "2025-11-23T18:28:18.913Z",
   "root": ".",
   "detectedFramework": {
     "framework": "nextjs",
@@ -338,6 +338,249 @@
       "grouping": "transfer"
     },
     {
+      "file": "src/modules/account/components/address-card/add-address.tsx",
+      "line": 68,
+      "type": "name",
+      "snippet": "<Input\n                  label=\"First name\"\n                  name=\"first_name\"\n                  required\n                  autoComplete=\"given-name\"\n                  data-testid=\"first-name-input\"\n                />",
+      "status": "non-compliant",
+      "reason": "Name: Collects personal data before recording valid consent.",
+      "problems": [
+        {
+          "problem": "Name: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
+        }
+      ],
+      "classification": "collect",
+      "regulations": [
+        "GDPR",
+        "DPDP",
+        "CCPA/CPRA"
+      ],
+      "source": "first-party",
+      "severity": "medium",
+      "themes": [
+        "consent-required-data-collection"
+      ],
+      "agentSummary": "Name: Collects personal data before recording valid consent.",
+      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
+      "grouping": "collect"
+    },
+    {
+      "file": "src/modules/account/components/address-card/add-address.tsx",
+      "line": 79,
+      "type": "name",
+      "snippet": "<Input\n                  label=\"Last name\"\n                  name=\"last_name\"\n                  required\n                  autoComplete=\"family-name\"\n                  data-testid=\"last-name-input\"\n                />",
+      "status": "non-compliant",
+      "reason": "Name: Collects personal data before recording valid consent.",
+      "problems": [
+        {
+          "problem": "Name: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
+        }
+      ],
+      "classification": "collect",
+      "regulations": [
+        "GDPR",
+        "DPDP",
+        "CCPA/CPRA"
+      ],
+      "source": "first-party",
+      "severity": "medium",
+      "themes": [
+        "consent-required-data-collection"
+      ],
+      "agentSummary": "Name: Collects personal data before recording valid consent.",
+      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
+      "grouping": "collect"
+    },
+    {
+      "file": "src/modules/account/components/address-card/add-address.tsx",
+      "line": 91,
+      "type": "name",
+      "snippet": "<Input\n                label=\"Company\"\n                name=\"company\"\n                autoComplete=\"organization\"\n                data-testid=\"company-input\"\n              />",
+      "status": "non-compliant",
+      "reason": "Name: Collects personal data before recording valid consent.",
+      "problems": [
+        {
+          "problem": "Name: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
+        }
+      ],
+      "classification": "collect",
+      "regulations": [
+        "GDPR",
+        "DPDP",
+        "CCPA/CPRA"
+      ],
+      "source": "first-party",
+      "severity": "medium",
+      "themes": [
+        "consent-required-data-collection"
+      ],
+      "agentSummary": "Name: Collects personal data before recording valid consent.",
+      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
+      "grouping": "collect"
+    },
+    {
+      "file": "src/modules/account/components/address-card/add-address.tsx",
+      "line": 101,
+      "type": "address",
+      "snippet": "<Input\n                label=\"Address\"\n                name=\"address_1\"\n                required\n                autoComplete=\"address-line1\"\n                data-testid=\"address-1-input\"\n              />",
+      "status": "non-compliant",
+      "reason": "Address: Collects personal data before recording valid consent.",
+      "problems": [
+        {
+          "problem": "Address: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
+        }
+      ],
+      "classification": "collect",
+      "regulations": [
+        "GDPR",
+        "DPDP",
+        "CCPA/CPRA"
+      ],
+      "source": "first-party",
+      "severity": "medium",
+      "themes": [
+        "consent-required-data-collection"
+      ],
+      "agentSummary": "Address: Collects personal data before recording valid consent.",
+      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
+      "grouping": "collect"
+    },
+    {
+      "file": "src/modules/account/components/address-card/add-address.tsx",
+      "line": 112,
+      "type": "name",
+      "snippet": "<Input\n                label=\"Apartment, suite, etc.\"\n                name=\"address_2\"\n                autoComplete=\"address-line2\"\n                data-testid=\"address-2-input\"\n              />",
+      "status": "non-compliant",
+      "reason": "Name: Collects personal data before recording valid consent.",
+      "problems": [
+        {
+          "problem": "Name: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
+        }
+      ],
+      "classification": "collect",
+      "regulations": [
+        "GDPR",
+        "DPDP",
+        "CCPA/CPRA"
+      ],
+      "source": "first-party",
+      "severity": "medium",
+      "themes": [
+        "consent-required-data-collection"
+      ],
+      "agentSummary": "Name: Collects personal data before recording valid consent.",
+      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
+      "grouping": "collect"
+    },
+    {
+      "file": "src/modules/account/components/address-card/add-address.tsx",
+      "line": 123,
+      "type": "address",
+      "snippet": "<Input\n                  label=\"Postal code\"\n                  name=\"postal_code\"\n                  required\n                  autoComplete=\"postal-code\"\n                  data-testid=\"postal-code-input\"\n                />",
+      "status": "non-compliant",
+      "reason": "Address: Collects personal data before recording valid consent.",
+      "problems": [
+        {
+          "problem": "Address: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
+        }
+      ],
+      "classification": "collect",
+      "regulations": [
+        "GDPR",
+        "DPDP",
+        "CCPA/CPRA"
+      ],
+      "source": "first-party",
+      "severity": "medium",
+      "themes": [
+        "consent-required-data-collection"
+      ],
+      "agentSummary": "Address: Collects personal data before recording valid consent.",
+      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
+      "grouping": "collect"
+    },
+    {
+      "file": "src/modules/account/components/address-card/add-address.tsx",
+      "line": 134,
+      "type": "name",
+      "snippet": "<Input\n                  label=\"City\"\n                  name=\"city\"\n                  required\n                  autoComplete=\"locality\"\n                  data-testid=\"city-input\"\n                />",
+      "status": "non-compliant",
+      "reason": "Name: Collects personal data before recording valid consent.",
+      "problems": [
+        {
+          "problem": "Name: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
+        }
+      ],
+      "classification": "collect",
+      "regulations": [
+        "GDPR",
+        "DPDP",
+        "CCPA/CPRA"
+      ],
+      "source": "first-party",
+      "severity": "medium",
+      "themes": [
+        "consent-required-data-collection"
+      ],
+      "agentSummary": "Name: Collects personal data before recording valid consent.",
+      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
+      "grouping": "collect"
+    },
+    {
+      "file": "src/modules/account/components/address-card/add-address.tsx",
+      "line": 146,
+      "type": "name",
+      "snippet": "<Input\n                label=\"Province / State\"\n                name=\"province\"\n                autoComplete=\"address-level1\"\n                data-testid=\"state-input\"\n              />",
+      "status": "non-compliant",
+      "reason": "Name: Collects personal data before recording valid consent.",
+      "problems": [
+        {
+          "problem": "Name: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
+        }
+      ],
+      "classification": "collect",
+      "regulations": [
+        "GDPR",
+        "DPDP",
+        "CCPA/CPRA"
+      ],
+      "source": "first-party",
+      "severity": "medium",
+      "themes": [
+        "consent-required-data-collection"
+      ],
+      "agentSummary": "Name: Collects personal data before recording valid consent.",
+      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
+      "grouping": "collect"
+    },
+    {
+      "file": "src/modules/account/components/address-card/add-address.tsx",
+      "line": 167,
+      "type": "phone",
+      "snippet": "<Input\n                label=\"Phone\"\n                name=\"phone\"\n                autoComplete=\"phone\"\n                data-testid=\"phone-input\"\n              />",
+      "status": "non-compliant",
+      "reason": "Phone: Collects personal data before recording valid consent.",
+      "problems": [
+        {
+          "problem": "Phone: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
+        }
+      ],
+      "classification": "collect",
+      "regulations": [
+        "GDPR",
+        "DPDP",
+        "CCPA/CPRA"
+      ],
+      "source": "first-party",
+      "severity": "medium",
+      "themes": [
+        "consent-required-data-collection"
+      ],
+      "agentSummary": "Phone: Collects personal data before recording valid consent.",
+      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
+      "grouping": "collect"
+    },
+    {
       "file": "src/modules/account/components/address-card/edit-address-modal.tsx",
       "line": 129,
       "type": "name",
@@ -608,249 +851,6 @@
       "grouping": "collect"
     },
     {
-      "file": "src/modules/account/components/address-card/add-address.tsx",
-      "line": 68,
-      "type": "name",
-      "snippet": "<Input\n                  label=\"First name\"\n                  name=\"first_name\"\n                  required\n                  autoComplete=\"given-name\"\n                  data-testid=\"first-name-input\"\n                />",
-      "status": "non-compliant",
-      "reason": "Name: Collects personal data before recording valid consent.",
-      "problems": [
-        {
-          "problem": "Name: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
-        }
-      ],
-      "classification": "collect",
-      "regulations": [
-        "GDPR",
-        "DPDP",
-        "CCPA/CPRA"
-      ],
-      "source": "first-party",
-      "severity": "medium",
-      "themes": [
-        "consent-required-data-collection"
-      ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
-    },
-    {
-      "file": "src/modules/account/components/address-card/add-address.tsx",
-      "line": 79,
-      "type": "name",
-      "snippet": "<Input\n                  label=\"Last name\"\n                  name=\"last_name\"\n                  required\n                  autoComplete=\"family-name\"\n                  data-testid=\"last-name-input\"\n                />",
-      "status": "non-compliant",
-      "reason": "Name: Collects personal data before recording valid consent.",
-      "problems": [
-        {
-          "problem": "Name: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
-        }
-      ],
-      "classification": "collect",
-      "regulations": [
-        "GDPR",
-        "DPDP",
-        "CCPA/CPRA"
-      ],
-      "source": "first-party",
-      "severity": "medium",
-      "themes": [
-        "consent-required-data-collection"
-      ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
-    },
-    {
-      "file": "src/modules/account/components/address-card/add-address.tsx",
-      "line": 91,
-      "type": "name",
-      "snippet": "<Input\n                label=\"Company\"\n                name=\"company\"\n                autoComplete=\"organization\"\n                data-testid=\"company-input\"\n              />",
-      "status": "non-compliant",
-      "reason": "Name: Collects personal data before recording valid consent.",
-      "problems": [
-        {
-          "problem": "Name: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
-        }
-      ],
-      "classification": "collect",
-      "regulations": [
-        "GDPR",
-        "DPDP",
-        "CCPA/CPRA"
-      ],
-      "source": "first-party",
-      "severity": "medium",
-      "themes": [
-        "consent-required-data-collection"
-      ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
-    },
-    {
-      "file": "src/modules/account/components/address-card/add-address.tsx",
-      "line": 101,
-      "type": "address",
-      "snippet": "<Input\n                label=\"Address\"\n                name=\"address_1\"\n                required\n                autoComplete=\"address-line1\"\n                data-testid=\"address-1-input\"\n              />",
-      "status": "non-compliant",
-      "reason": "Address: Collects personal data before recording valid consent.",
-      "problems": [
-        {
-          "problem": "Address: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
-        }
-      ],
-      "classification": "collect",
-      "regulations": [
-        "GDPR",
-        "DPDP",
-        "CCPA/CPRA"
-      ],
-      "source": "first-party",
-      "severity": "medium",
-      "themes": [
-        "consent-required-data-collection"
-      ],
-      "agentSummary": "Address: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
-    },
-    {
-      "file": "src/modules/account/components/address-card/add-address.tsx",
-      "line": 112,
-      "type": "name",
-      "snippet": "<Input\n                label=\"Apartment, suite, etc.\"\n                name=\"address_2\"\n                autoComplete=\"address-line2\"\n                data-testid=\"address-2-input\"\n              />",
-      "status": "non-compliant",
-      "reason": "Name: Collects personal data before recording valid consent.",
-      "problems": [
-        {
-          "problem": "Name: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
-        }
-      ],
-      "classification": "collect",
-      "regulations": [
-        "GDPR",
-        "DPDP",
-        "CCPA/CPRA"
-      ],
-      "source": "first-party",
-      "severity": "medium",
-      "themes": [
-        "consent-required-data-collection"
-      ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
-    },
-    {
-      "file": "src/modules/account/components/address-card/add-address.tsx",
-      "line": 123,
-      "type": "address",
-      "snippet": "<Input\n                  label=\"Postal code\"\n                  name=\"postal_code\"\n                  required\n                  autoComplete=\"postal-code\"\n                  data-testid=\"postal-code-input\"\n                />",
-      "status": "non-compliant",
-      "reason": "Address: Collects personal data before recording valid consent.",
-      "problems": [
-        {
-          "problem": "Address: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
-        }
-      ],
-      "classification": "collect",
-      "regulations": [
-        "GDPR",
-        "DPDP",
-        "CCPA/CPRA"
-      ],
-      "source": "first-party",
-      "severity": "medium",
-      "themes": [
-        "consent-required-data-collection"
-      ],
-      "agentSummary": "Address: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
-    },
-    {
-      "file": "src/modules/account/components/address-card/add-address.tsx",
-      "line": 134,
-      "type": "name",
-      "snippet": "<Input\n                  label=\"City\"\n                  name=\"city\"\n                  required\n                  autoComplete=\"locality\"\n                  data-testid=\"city-input\"\n                />",
-      "status": "non-compliant",
-      "reason": "Name: Collects personal data before recording valid consent.",
-      "problems": [
-        {
-          "problem": "Name: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
-        }
-      ],
-      "classification": "collect",
-      "regulations": [
-        "GDPR",
-        "DPDP",
-        "CCPA/CPRA"
-      ],
-      "source": "first-party",
-      "severity": "medium",
-      "themes": [
-        "consent-required-data-collection"
-      ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
-    },
-    {
-      "file": "src/modules/account/components/address-card/add-address.tsx",
-      "line": 146,
-      "type": "name",
-      "snippet": "<Input\n                label=\"Province / State\"\n                name=\"province\"\n                autoComplete=\"address-level1\"\n                data-testid=\"state-input\"\n              />",
-      "status": "non-compliant",
-      "reason": "Name: Collects personal data before recording valid consent.",
-      "problems": [
-        {
-          "problem": "Name: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
-        }
-      ],
-      "classification": "collect",
-      "regulations": [
-        "GDPR",
-        "DPDP",
-        "CCPA/CPRA"
-      ],
-      "source": "first-party",
-      "severity": "medium",
-      "themes": [
-        "consent-required-data-collection"
-      ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
-    },
-    {
-      "file": "src/modules/account/components/address-card/add-address.tsx",
-      "line": 167,
-      "type": "phone",
-      "snippet": "<Input\n                label=\"Phone\"\n                name=\"phone\"\n                autoComplete=\"phone\"\n                data-testid=\"phone-input\"\n              />",
-      "status": "non-compliant",
-      "reason": "Phone: Collects personal data before recording valid consent.",
-      "problems": [
-        {
-          "problem": "Phone: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
-        }
-      ],
-      "classification": "collect",
-      "regulations": [
-        "GDPR",
-        "DPDP",
-        "CCPA/CPRA"
-      ],
-      "source": "first-party",
-      "severity": "medium",
-      "themes": [
-        "consent-required-data-collection"
-      ],
-      "agentSummary": "Phone: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
-    },
-    {
       "file": "src/modules/account/components/login/index.tsx",
       "line": 26,
       "type": "email",
@@ -901,33 +901,6 @@
         "consent-required-data-collection"
       ],
       "agentSummary": "Password: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
-    },
-    {
-      "file": "src/modules/account/components/profile-email/index.tsx",
-      "line": 60,
-      "type": "email",
-      "snippet": "<Input\n            label=\"Email\"\n            name=\"email\"\n            type=\"email\"\n            autoComplete=\"email\"\n            required\n            defaultValue={customer.email}\n            data-testid=\"email-input\"\n          />",
-      "status": "non-compliant",
-      "reason": "Email: Collects personal data before recording valid consent.",
-      "problems": [
-        {
-          "problem": "Email: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
-        }
-      ],
-      "classification": "collect",
-      "regulations": [
-        "GDPR",
-        "DPDP",
-        "CCPA/CPRA"
-      ],
-      "source": "first-party",
-      "severity": "medium",
-      "themes": [
-        "consent-required-data-collection"
-      ],
-      "agentSummary": "Email: Collects personal data before recording valid consent.",
       "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
       "grouping": "collect"
     },
@@ -1256,6 +1229,60 @@
       "grouping": "collect"
     },
     {
+      "file": "src/modules/account/components/profile-email/index.tsx",
+      "line": 60,
+      "type": "email",
+      "snippet": "<Input\n            label=\"Email\"\n            name=\"email\"\n            type=\"email\"\n            autoComplete=\"email\"\n            required\n            defaultValue={customer.email}\n            data-testid=\"email-input\"\n          />",
+      "status": "non-compliant",
+      "reason": "Email: Collects personal data before recording valid consent.",
+      "problems": [
+        {
+          "problem": "Email: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
+        }
+      ],
+      "classification": "collect",
+      "regulations": [
+        "GDPR",
+        "DPDP",
+        "CCPA/CPRA"
+      ],
+      "source": "first-party",
+      "severity": "medium",
+      "themes": [
+        "consent-required-data-collection"
+      ],
+      "agentSummary": "Email: Collects personal data before recording valid consent.",
+      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
+      "grouping": "collect"
+    },
+    {
+      "file": "src/modules/account/components/profile-phone/index.tsx",
+      "line": 59,
+      "type": "phone",
+      "snippet": "<Input\n            label=\"Phone\"\n            name=\"phone\"\n            type=\"phone\"\n            autoComplete=\"phone\"\n            required\n            defaultValue={customer.phone ?? \"\"}\n            data-testid=\"phone-input\"\n          />",
+      "status": "non-compliant",
+      "reason": "Phone: Collects personal data before recording valid consent.",
+      "problems": [
+        {
+          "problem": "Phone: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
+        }
+      ],
+      "classification": "collect",
+      "regulations": [
+        "GDPR",
+        "DPDP",
+        "CCPA/CPRA"
+      ],
+      "source": "first-party",
+      "severity": "medium",
+      "themes": [
+        "consent-required-data-collection"
+      ],
+      "agentSummary": "Phone: Collects personal data before recording valid consent.",
+      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
+      "grouping": "collect"
+    },
+    {
       "file": "src/modules/account/components/profile-password/index.tsx",
       "line": 43,
       "type": "password",
@@ -1333,33 +1360,6 @@
         "consent-required-data-collection"
       ],
       "agentSummary": "Password: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
-    },
-    {
-      "file": "src/modules/account/components/profile-phone/index.tsx",
-      "line": 59,
-      "type": "phone",
-      "snippet": "<Input\n            label=\"Phone\"\n            name=\"phone\"\n            type=\"phone\"\n            autoComplete=\"phone\"\n            required\n            defaultValue={customer.phone ?? \"\"}\n            data-testid=\"phone-input\"\n          />",
-      "status": "non-compliant",
-      "reason": "Phone: Collects personal data before recording valid consent.",
-      "problems": [
-        {
-          "problem": "Phone: Collecting personal data requires explicit consent (GDPR Art. 6, DPDP Sec. 4)."
-        }
-      ],
-      "classification": "collect",
-      "regulations": [
-        "GDPR",
-        "DPDP",
-        "CCPA/CPRA"
-      ],
-      "source": "first-party",
-      "severity": "medium",
-      "themes": [
-        "consent-required-data-collection"
-      ],
-      "agentSummary": "Phone: Collects personal data before recording valid consent.",
       "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
       "grouping": "collect"
     },
@@ -1652,13 +1652,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Address: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects postal code without valid consent.",
+      "recommendedAction": "Implement a consent mechanism to obtain user consent before collecting postal code data.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/billing_address/index.tsx",
@@ -1679,13 +1680,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects city name without valid consent.",
+      "recommendedAction": "Ensure that user consent is obtained prior to collecting city name data.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/billing_address/index.tsx",
@@ -1706,13 +1708,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects state/province without valid consent.",
+      "recommendedAction": "Implement a consent mechanism to collect state/province data only after obtaining user consent.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/billing_address/index.tsx",
@@ -1733,13 +1736,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Phone: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects phone number without valid consent.",
+      "recommendedAction": "Ensure that consent is obtained before collecting phone number data.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/discount-code/index.tsx",
@@ -1760,13 +1764,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects discount code without valid consent.",
+      "recommendedAction": "Implement a consent mechanism to collect discount code data only after obtaining user consent.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/shipping-address/index.tsx",
@@ -1787,13 +1792,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects first name without valid consent.",
+      "recommendedAction": "Ensure that user consent is obtained prior to collecting first name data.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/shipping-address/index.tsx",
@@ -1814,13 +1820,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects last name without valid consent.",
+      "recommendedAction": "Implement a consent mechanism to collect last name data only after obtaining user consent.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/shipping-address/index.tsx",
@@ -1841,13 +1848,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Address: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects shipping address without valid consent.",
+      "recommendedAction": "Ensure that consent is obtained before collecting shipping address data.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/shipping-address/index.tsx",
@@ -1868,13 +1876,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects company name without valid consent.",
+      "recommendedAction": "Implement a consent mechanism to collect company name data only after obtaining user consent.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/shipping-address/index.tsx",
@@ -1895,13 +1904,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Address: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects postal code without valid consent.",
+      "recommendedAction": "Ensure that user consent is obtained prior to collecting postal code data.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/shipping-address/index.tsx",
@@ -1922,13 +1932,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects city name without valid consent.",
+      "recommendedAction": "Implement a consent mechanism to collect city name data only after obtaining user consent.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/shipping-address/index.tsx",
@@ -1949,13 +1960,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects state/province without valid consent.",
+      "recommendedAction": "Ensure that user consent is obtained prior to collecting state/province data.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/shipping-address/index.tsx",
@@ -1976,13 +1988,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Email: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects email without valid consent.",
+      "recommendedAction": "Implement a consent mechanism to collect email data only after obtaining user consent.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/checkout/components/shipping-address/index.tsx",
@@ -2003,13 +2016,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Phone: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects phone number without valid consent.",
+      "recommendedAction": "Ensure that consent is obtained before collecting phone number data.",
+      "grouping": "Data Collection"
     },
     {
       "file": "src/modules/common/components/input/index.tsx",
@@ -2030,13 +2044,14 @@
         "CCPA/CPRA"
       ],
       "source": "first-party",
-      "severity": "medium",
+      "severity": "high",
       "themes": [
-        "consent-required-data-collection"
+        "Consent Enforcement",
+        "Data Minimization"
       ],
-      "agentSummary": "Name: Collects personal data before recording valid consent.",
-      "recommendedAction": "Gate personal-data collection behind explicit consent and minimise stored fields.",
-      "grouping": "collect"
+      "agentSummary": "Collects name without valid consent.",
+      "recommendedAction": "Implement a consent mechanism to collect name data only after obtaining user consent.",
+      "grouping": "Data Collection"
     }
   ]
 }
